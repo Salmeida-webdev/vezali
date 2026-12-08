@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vezali-api",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-08",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "vezali-prod",
+      "database_id": "e3b7ddb2-66ff-4c33-aa4c-859949fe3653",
+      "migrations_dir": "drizzle"
+    }
+  ]
+}
